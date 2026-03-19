@@ -1,0 +1,17 @@
+Trail Name|Backpack Weight|Snack Pack|Weather Note|Buddy Call
+Blue Ridge Loop|18lb|almonds|bring shell|nina
+Granite Fork|19lb|jerky|watch wind|omar
+Cedar Drop|20lb|fig bar|bring shell|lee
+Aspen Crest|21lb|trail mix|watch wind|nina
+Blue Ridge Loop|22lb|almonds|bring shell|omar
+Granite Fork|23lb|jerky|watch wind|lee
+Cedar Drop|24lb|fig bar|bring shell|nina
+Aspen Crest|25lb|trail mix|watch wind|omar
+Blue Ridge Loop|26lb|almonds|bring shell|lee
+Granite Fork|27lb|jerky|watch wind|nina
+Cedar Drop|28lb|fig bar|bring shell|omar
+Aspen Crest|29lb|trail mix|watch wind|lee
+Blue Ridge Loop|30lb|almonds|bring shell|nina
+Granite Fork|31lb|jerky|watch wind|omar
+Cedar Drop|32lb|fig bar|bring shell|lee
+Aspen Crest|33lb|trail mix|watch wind|nina

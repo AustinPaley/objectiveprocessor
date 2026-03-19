@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ad Order Normalizer MVP</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Order Intake MVP</p>
+          <h1>Use previous valid orders to create objectives.</h1>
+          <p class="lede">
+            Upload PDF, Excel, CSV, or TXT source files, normalize them, and then build grouped local or national
+            objectives from what was found.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <label class="upload-button">
+            <input id="file-input" type="file" accept=".pdf,.xlsx,.xls,.csv,.txt" />
+            <span id="upload-label">Upload order file</span>
+          </label>
+          <button id="reset-button" class="secondary-button" type="button">Clear Objectives</button>
+        </div>
+      </section>
+
+      <section class="stats-row">
+        <div class="stat-card"><span>Current file</span><strong id="stat-file">sample-order.csv</strong></div>
+        <div class="stat-card"><span>Rows loaded</span><strong id="stat-rows">1</strong></div>
+        <div class="stat-card"><span>Rows ready</span><strong id="stat-ready">1</strong></div>
+        <div class="stat-card"><span>Objective groups</span><strong id="stat-objectives">1</strong></div>
+      </section>
+
+      <section id="feedback-panel" class="panel warning-panel hidden">
+        <h2>Validation and parsing feedback</h2>
+        <div id="feedback-messages"></div>
+      </section>
+
+      <section id="upload-rows-panel" class="panel upload-rows-panel">
+        <button id="toggle-grid-button" class="data-toggle" type="button" aria-expanded="false">
+          Show processed data
+        </button>
+        <div id="data-panel-body" class="data-panel-body hidden">
+          <div class="section-heading section-heading-tight">
+            <div>
+              <h2>Attempted upload rows</h2>
+              <p>The normalized row data is kept here for review, but objectives are the primary workflow.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <colgroup id="table-colgroup"></colgroup>
+              <thead>
+                <tr id="table-head-row"></tr>
+              </thead>
+              <tbody id="table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel planner-summary-panel">
+        <div class="section-heading section-heading-tight">
+          <div>
+            <h2>Why These Objectives Were Created</h2>
+            <ul id="planner-summary" class="planner-summary-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <section class="panel objective-panel">
+          <div class="section-heading section-heading-tight">
+            <div>
+              <h2>Objective builder</h2>
+              <p id="objective-builder-copy">Answer a few prompts, then edit the recommended objective groups.</p>
+            </div>
+          </div>
+
+          <div id="objective-empty-state" class="objective-empty-state hidden">
+            <h3>No objective recommendations yet.</h3>
+            <p>Upload a TV order file to parse the rows, detect whether it looks local or national, and generate recommended objective groups.</p>
+          </div>
+
+          <div id="prompt-grid" class="strategy-panel">
+            <div class="section-heading section-heading-tight strategy-panel-heading">
+              <div>
+                <h3>Upload Strategy</h3>
+                <p>These settings were used to build the objectives below.</p>
+              </div>
+            </div>
+
+            <div class="strategy-grid">
+              <article class="strategy-item">
+                <span class="strategy-label">Objective type</span>
+                <div id="mode-options" class="strategy-value"></div>
+                <p id="mode-recommendation" class="strategy-copy"></p>
+              </article>
+
+              <article class="strategy-item">
+                <span class="strategy-label">Grouping rule</span>
+                <div id="grouping-options" class="strategy-value"></div>
+                <p id="grouping-recommendation" class="strategy-copy"></p>
+              </article>
+
+              <article class="strategy-item">
+                <span class="strategy-label">KPI management</span>
+                <div id="cadence-options" class="strategy-value"></div>
+                <p id="cadence-recommendation" class="strategy-copy"></p>
+              </article>
+            </div>
+          </div>
+
+          <div class="objective-toolbar">
+            <div id="objective-summary" class="objective-summary"></div>
+          </div>
+
+          <div id="rejected-objectives" class="rejected-objectives hidden"></div>
+          <div id="objective-list" class="objective-list"></div>
+        </section>
+      </section>
+    </main>
+
+    <button id="export-objectives-button" class="export-objectives-button hidden" type="button">
+      Export Accepted Objectives
+    </button>
+
+    <div id="upload-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="upload-modal-title">
+      <div class="modal-card">
+        <div class="section-heading section-heading-tight">
+          <div>
+            <h2 id="upload-modal-title">Set Upload Strategy</h2>
+            <p>Choose the campaign setup before the file is processed. These choices are locked to this upload.</p>
+          </div>
+        </div>
+        <div class="modal-prompts">
+          <article class="prompt-card">
+            <h3>Is this order local or national?</h3>
+            <p id="modal-mode-recommendation" class="prompt-copy"></p>
+            <div id="modal-mode-options" class="choice-row"></div>
+          </article>
+          <article class="prompt-card">
+            <h3>How should KPIs be managed?</h3>
+            <div id="modal-cadence-options" class="choice-row"></div>
+          </article>
+        </div>
+        <div class="modal-actions">
+          <button id="cancel-upload-button" class="secondary-button" type="button">Cancel</button>
+          <button id="confirm-upload-button" class="upload-submit-button" type="button">Process file</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+  </html>

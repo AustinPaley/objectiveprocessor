@@ -1,0 +1,19 @@
+Ingredient,Warehouse Zone,Reorder Qty,Aisle Status,Shelf Owner
+Flour,cold-1,10,restock-now,mira
+Milk,cold-2,11,check-friday,colin
+Eggs,cold-3,12,restock-now,ava
+Cocoa,cold-4,13,check-friday,mira
+Butter,cold-1,14,restock-now,colin
+Yeast,cold-2,15,check-friday,ava
+Flour,cold-3,16,restock-now,mira
+Milk,cold-4,17,check-friday,colin
+Eggs,cold-1,18,restock-now,ava
+Cocoa,cold-2,19,check-friday,mira
+Butter,cold-3,20,restock-now,colin
+Yeast,cold-4,21,check-friday,ava
+Flour,cold-1,22,restock-now,mira
+Milk,cold-2,23,check-friday,colin
+Eggs,cold-3,24,restock-now,ava
+Cocoa,cold-4,25,check-friday,mira
+Butter,cold-1,26,restock-now,colin
+Yeast,cold-2,27,check-friday,ava

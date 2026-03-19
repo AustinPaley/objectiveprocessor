@@ -1,0 +1,37 @@
+Advertiser,Agency,Market,Station,Channel,Program,Air Date,Daypart,Spot Length,Units,Rate,Gross Amount,Order #,Notes,Routing Queue,Buyer Confidence,Legacy Spend Class,Ignore This Token
+Acme Auto,North Shore Media,New York,WABC,ABC,Local News at 6,04/01/2026,Early Morning,15,1,225,225,ORD-2026-1001,rotation standard,queue-1,92%,LCL-A,memo-01-ignore
+Beacon Health,Signal Peak Buying,Chicago,WNBC,NBC,Morning Wake Up,04/02/2026,Daytime,30,2,260,520,ORD-2026-1002,hold for trafficking,queue-2,91%,LCL-B,memo-02-ignore
+Crown Telecom,Local Lens Agency,Dallas,WCBS,CBS,Prime Crime,04/03/2026,Early Fringe,60,3,295,885,ORD-2026-1003,okay to split week,queue-3,90%,NAT-C,memo-03-ignore
+Harbor Bank,North Shore Media,Atlanta,WFOX,FOX,High School Highlights,04/04/2026,Prime,15,4,330,1320,ORD-2026-1004,client prefers sports adjacency,queue-4,89%,LCL-A,memo-04-ignore
+Acme Auto,Signal Peak Buying,Phoenix,KTLA,CW,Weekend Sports Wrap,04/05/2026,Late News,30,1,365,365,ORD-2026-1005,priority in first break,queue-5,88%,LCL-B,memo-05-ignore
+Beacon Health,Local Lens Agency,Denver,WPIX,IND,Community Pulse,04/06/2026,Weekend,60,2,400,800,ORD-2026-1006,requires makegood tracking,queue-1,87%,NAT-C,memo-06-ignore
+Crown Telecom,North Shore Media,New York,WABC,ABC,Local News at 6,04/07/2026,Early Morning,15,3,225,675,ORD-2026-1007,rotation standard,queue-2,86%,LCL-A,memo-07-ignore
+Harbor Bank,Signal Peak Buying,Chicago,WNBC,NBC,Morning Wake Up,04/08/2026,Daytime,30,4,260,1040,ORD-2026-1008,hold for trafficking,queue-3,92%,LCL-B,memo-08-ignore
+Acme Auto,Local Lens Agency,Dallas,WCBS,CBS,Prime Crime,04/09/2026,Early Fringe,60,1,295,295,ORD-2026-1009,okay to split week,queue-4,91%,NAT-C,memo-09-ignore
+Beacon Health,North Shore Media,Atlanta,WFOX,FOX,High School Highlights,04/10/2026,Prime,15,2,330,660,ORD-2026-1010,client prefers sports adjacency,queue-5,90%,LCL-A,memo-10-ignore
+Crown Telecom,Signal Peak Buying,Phoenix,KTLA,CW,Weekend Sports Wrap,04/11/2026,Late News,30,3,365,1095,ORD-2026-1011,priority in first break,queue-1,89%,LCL-B,memo-11-ignore
+Harbor Bank,Local Lens Agency,Denver,WPIX,IND,Community Pulse,04/12/2026,Weekend,60,4,400,1600,ORD-2026-1012,requires makegood tracking,queue-2,88%,NAT-C,memo-12-ignore
+Acme Auto,North Shore Media,New York,WABC,ABC,Local News at 6,04/13/2026,Early Morning,15,1,225,225,ORD-2026-1013,rotation standard,queue-3,87%,LCL-A,memo-13-ignore
+Beacon Health,Signal Peak Buying,Chicago,WNBC,NBC,Morning Wake Up,04/14/2026,Daytime,30,2,260,520,ORD-2026-1014,hold for trafficking,queue-4,86%,LCL-B,memo-14-ignore
+Crown Telecom,Local Lens Agency,Dallas,WCBS,CBS,Prime Crime,04/15/2026,Early Fringe,60,3,295,885,ORD-2026-1015,okay to split week,queue-5,92%,NAT-C,memo-15-ignore
+Harbor Bank,North Shore Media,Atlanta,WFOX,FOX,High School Highlights,04/16/2026,Prime,15,4,330,1320,ORD-2026-1016,client prefers sports adjacency,queue-1,91%,LCL-A,memo-16-ignore
+Acme Auto,Signal Peak Buying,Phoenix,KTLA,CW,Weekend Sports Wrap,04/17/2026,Late News,30,1,365,365,ORD-2026-1017,priority in first break,queue-2,90%,LCL-B,memo-17-ignore
+Beacon Health,Local Lens Agency,Denver,WPIX,IND,Community Pulse,04/18/2026,Weekend,60,2,400,800,ORD-2026-1018,requires makegood tracking,queue-3,89%,NAT-C,memo-18-ignore
+Crown Telecom,North Shore Media,New York,WABC,ABC,Local News at 6,04/19/2026,Early Morning,15,3,225,675,ORD-2026-1019,rotation standard,queue-4,88%,LCL-A,memo-19-ignore
+Harbor Bank,Signal Peak Buying,Chicago,WNBC,NBC,Morning Wake Up,04/20/2026,Daytime,30,4,260,1040,ORD-2026-1020,hold for trafficking,queue-5,87%,LCL-B,memo-20-ignore
+Acme Auto,Local Lens Agency,Dallas,WCBS,CBS,Prime Crime,04/21/2026,Early Fringe,60,1,295,295,ORD-2026-1021,okay to split week,queue-1,86%,NAT-C,memo-21-ignore
+Beacon Health,North Shore Media,Atlanta,WFOX,FOX,High School Highlights,04/22/2026,Prime,15,2,330,660,ORD-2026-1022,client prefers sports adjacency,queue-2,92%,LCL-A,memo-22-ignore
+Crown Telecom,Signal Peak Buying,Phoenix,KTLA,CW,Weekend Sports Wrap,04/23/2026,Late News,30,3,365,1095,ORD-2026-1023,priority in first break,queue-3,91%,LCL-B,memo-23-ignore
+Harbor Bank,Local Lens Agency,Denver,WPIX,IND,Community Pulse,04/24/2026,Weekend,60,4,400,1600,ORD-2026-1024,requires makegood tracking,queue-4,90%,NAT-C,memo-24-ignore
+Acme Auto,North Shore Media,New York,WABC,ABC,Local News at 6,04/25/2026,Early Morning,15,1,225,225,ORD-2026-1025,rotation standard,queue-5,89%,LCL-A,memo-25-ignore
+Beacon Health,Signal Peak Buying,Chicago,WNBC,NBC,Morning Wake Up,04/26/2026,Daytime,30,2,260,520,ORD-2026-1026,hold for trafficking,queue-1,88%,LCL-B,memo-26-ignore
+Crown Telecom,Local Lens Agency,Dallas,WCBS,CBS,Prime Crime,04/27/2026,Early Fringe,60,3,295,885,ORD-2026-1027,okay to split week,queue-2,87%,NAT-C,memo-27-ignore
+Harbor Bank,North Shore Media,Atlanta,WFOX,FOX,High School Highlights,04/28/2026,Prime,15,4,330,1320,ORD-2026-1028,client prefers sports adjacency,queue-3,86%,LCL-A,memo-28-ignore
+Acme Auto,Signal Peak Buying,Phoenix,KTLA,CW,Weekend Sports Wrap,04/29/2026,Late News,30,1,365,365,ORD-2026-1029,priority in first break,queue-4,92%,LCL-B,memo-29-ignore
+Beacon Health,Local Lens Agency,Denver,WPIX,IND,Community Pulse,04/30/2026,Weekend,60,2,400,800,ORD-2026-1030,requires makegood tracking,queue-5,91%,NAT-C,memo-30-ignore
+Crown Telecom,North Shore Media,New York,WABC,ABC,Local News at 6,05/01/2026,Early Morning,15,3,225,675,ORD-2026-1031,rotation standard,queue-1,90%,LCL-A,memo-31-ignore
+Harbor Bank,Signal Peak Buying,Chicago,WNBC,NBC,Morning Wake Up,05/02/2026,Daytime,30,4,260,1040,ORD-2026-1032,hold for trafficking,queue-2,89%,LCL-B,memo-32-ignore
+Acme Auto,Local Lens Agency,Dallas,WCBS,CBS,Prime Crime,05/03/2026,Early Fringe,60,1,295,295,ORD-2026-1033,okay to split week,queue-3,88%,NAT-C,memo-33-ignore
+Beacon Health,North Shore Media,Atlanta,WFOX,FOX,High School Highlights,05/04/2026,Prime,15,2,330,660,ORD-2026-1034,client prefers sports adjacency,queue-4,87%,LCL-A,memo-34-ignore
+Crown Telecom,Signal Peak Buying,Phoenix,KTLA,CW,Weekend Sports Wrap,05/05/2026,Late News,30,3,365,1095,ORD-2026-1035,priority in first break,queue-5,86%,LCL-B,memo-35-ignore
+Harbor Bank,Local Lens Agency,Denver,WPIX,IND,Community Pulse,05/06/2026,Weekend,60,4,400,1600,ORD-2026-1036,requires makegood tracking,queue-1,92%,NAT-C,memo-36-ignore

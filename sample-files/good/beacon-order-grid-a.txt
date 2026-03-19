@@ -1,0 +1,37 @@
+Advertiser|Agency|Market|Station|Channel|Program|Air Date|Daypart|Spot Length|Units|Rate|Gross Amount|Order #|Notes|Source Batch|Odd Marker|Memo Bucket
+Acme Auto|North Shore Media|New York|WABC|ABC|Local News at 6|04/01/2026|Early Morning|15|1|225|225|ORD-2026-1001|rotation standard|BATCH-01|alpha|memo-01
+Beacon Health|Signal Peak Buying|Chicago|WNBC|NBC|Morning Wake Up|04/02/2026|Daytime|30|2|260|520|ORD-2026-1002|hold for trafficking|BATCH-02|beta|memo-02
+Crown Telecom|Local Lens Agency|Dallas|WCBS|CBS|Prime Crime|04/03/2026|Early Fringe|60|3|295|885|ORD-2026-1003|okay to split week|BATCH-03|alpha|memo-03
+Harbor Bank|North Shore Media|Atlanta|WFOX|FOX|High School Highlights|04/04/2026|Prime|15|4|330|1320|ORD-2026-1004|client prefers sports adjacency|BATCH-01|beta|memo-04
+Acme Auto|Signal Peak Buying|Phoenix|KTLA|CW|Weekend Sports Wrap|04/05/2026|Late News|30|1|365|365|ORD-2026-1005|priority in first break|BATCH-02|alpha|memo-05
+Beacon Health|Local Lens Agency|Denver|WPIX|IND|Community Pulse|04/06/2026|Weekend|60|2|400|800|ORD-2026-1006|requires makegood tracking|BATCH-03|beta|memo-06
+Crown Telecom|North Shore Media|New York|WABC|ABC|Local News at 6|04/07/2026|Early Morning|15|3|225|675|ORD-2026-1007|rotation standard|BATCH-01|alpha|memo-07
+Harbor Bank|Signal Peak Buying|Chicago|WNBC|NBC|Morning Wake Up|04/08/2026|Daytime|30|4|260|1040|ORD-2026-1008|hold for trafficking|BATCH-02|beta|memo-08
+Acme Auto|Local Lens Agency|Dallas|WCBS|CBS|Prime Crime|04/09/2026|Early Fringe|60|1|295|295|ORD-2026-1009|okay to split week|BATCH-03|alpha|memo-09
+Beacon Health|North Shore Media|Atlanta|WFOX|FOX|High School Highlights|04/10/2026|Prime|15|2|330|660|ORD-2026-1010|client prefers sports adjacency|BATCH-01|beta|memo-10
+Crown Telecom|Signal Peak Buying|Phoenix|KTLA|CW|Weekend Sports Wrap|04/11/2026|Late News|30|3|365|1095|ORD-2026-1011|priority in first break|BATCH-02|alpha|memo-11
+Harbor Bank|Local Lens Agency|Denver|WPIX|IND|Community Pulse|04/12/2026|Weekend|60|4|400|1600|ORD-2026-1012|requires makegood tracking|BATCH-03|beta|memo-12
+Acme Auto|North Shore Media|New York|WABC|ABC|Local News at 6|04/13/2026|Early Morning|15|1|225|225|ORD-2026-1013|rotation standard|BATCH-01|alpha|memo-13
+Beacon Health|Signal Peak Buying|Chicago|WNBC|NBC|Morning Wake Up|04/14/2026|Daytime|30|2|260|520|ORD-2026-1014|hold for trafficking|BATCH-02|beta|memo-14
+Crown Telecom|Local Lens Agency|Dallas|WCBS|CBS|Prime Crime|04/15/2026|Early Fringe|60|3|295|885|ORD-2026-1015|okay to split week|BATCH-03|alpha|memo-15
+Harbor Bank|North Shore Media|Atlanta|WFOX|FOX|High School Highlights|04/16/2026|Prime|15|4|330|1320|ORD-2026-1016|client prefers sports adjacency|BATCH-01|beta|memo-16
+Acme Auto|Signal Peak Buying|Phoenix|KTLA|CW|Weekend Sports Wrap|04/17/2026|Late News|30|1|365|365|ORD-2026-1017|priority in first break|BATCH-02|alpha|memo-17
+Beacon Health|Local Lens Agency|Denver|WPIX|IND|Community Pulse|04/18/2026|Weekend|60|2|400|800|ORD-2026-1018|requires makegood tracking|BATCH-03|beta|memo-18
+Crown Telecom|North Shore Media|New York|WABC|ABC|Local News at 6|04/19/2026|Early Morning|15|3|225|675|ORD-2026-1019|rotation standard|BATCH-01|alpha|memo-19
+Harbor Bank|Signal Peak Buying|Chicago|WNBC|NBC|Morning Wake Up|04/20/2026|Daytime|30|4|260|1040|ORD-2026-1020|hold for trafficking|BATCH-02|beta|memo-20
+Acme Auto|Local Lens Agency|Dallas|WCBS|CBS|Prime Crime|04/21/2026|Early Fringe|60|1|295|295|ORD-2026-1021|okay to split week|BATCH-03|alpha|memo-21
+Beacon Health|North Shore Media|Atlanta|WFOX|FOX|High School Highlights|04/22/2026|Prime|15|2|330|660|ORD-2026-1022|client prefers sports adjacency|BATCH-01|beta|memo-22
+Crown Telecom|Signal Peak Buying|Phoenix|KTLA|CW|Weekend Sports Wrap|04/23/2026|Late News|30|3|365|1095|ORD-2026-1023|priority in first break|BATCH-02|alpha|memo-23
+Harbor Bank|Local Lens Agency|Denver|WPIX|IND|Community Pulse|04/24/2026|Weekend|60|4|400|1600|ORD-2026-1024|requires makegood tracking|BATCH-03|beta|memo-24
+Acme Auto|North Shore Media|New York|WABC|ABC|Local News at 6|04/25/2026|Early Morning|15|1|225|225|ORD-2026-1025|rotation standard|BATCH-01|alpha|memo-25
+Beacon Health|Signal Peak Buying|Chicago|WNBC|NBC|Morning Wake Up|04/26/2026|Daytime|30|2|260|520|ORD-2026-1026|hold for trafficking|BATCH-02|beta|memo-26
+Crown Telecom|Local Lens Agency|Dallas|WCBS|CBS|Prime Crime|04/27/2026|Early Fringe|60|3|295|885|ORD-2026-1027|okay to split week|BATCH-03|alpha|memo-27
+Harbor Bank|North Shore Media|Atlanta|WFOX|FOX|High School Highlights|04/28/2026|Prime|15|4|330|1320|ORD-2026-1028|client prefers sports adjacency|BATCH-01|beta|memo-28
+Acme Auto|Signal Peak Buying|Phoenix|KTLA|CW|Weekend Sports Wrap|04/29/2026|Late News|30|1|365|365|ORD-2026-1029|priority in first break|BATCH-02|alpha|memo-29
+Beacon Health|Local Lens Agency|Denver|WPIX|IND|Community Pulse|04/30/2026|Weekend|60|2|400|800|ORD-2026-1030|requires makegood tracking|BATCH-03|beta|memo-30
+Crown Telecom|North Shore Media|New York|WABC|ABC|Local News at 6|05/01/2026|Early Morning|15|3|225|675|ORD-2026-1031|rotation standard|BATCH-01|alpha|memo-31
+Harbor Bank|Signal Peak Buying|Chicago|WNBC|NBC|Morning Wake Up|05/02/2026|Daytime|30|4|260|1040|ORD-2026-1032|hold for trafficking|BATCH-02|beta|memo-32
+Acme Auto|Local Lens Agency|Dallas|WCBS|CBS|Prime Crime|05/03/2026|Early Fringe|60|1|295|295|ORD-2026-1033|okay to split week|BATCH-03|alpha|memo-33
+Beacon Health|North Shore Media|Atlanta|WFOX|FOX|High School Highlights|05/04/2026|Prime|15|2|330|660|ORD-2026-1034|client prefers sports adjacency|BATCH-01|beta|memo-34
+Crown Telecom|Signal Peak Buying|Phoenix|KTLA|CW|Weekend Sports Wrap|05/05/2026|Late News|30|3|365|1095|ORD-2026-1035|priority in first break|BATCH-02|alpha|memo-35
+Harbor Bank|Local Lens Agency|Denver|WPIX|IND|Community Pulse|05/06/2026|Weekend|60|4|400|1600|ORD-2026-1036|requires makegood tracking|BATCH-03|beta|memo-36

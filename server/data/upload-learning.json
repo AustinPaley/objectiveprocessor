@@ -1,0 +1,112 @@
+{
+  "tokenVotes": {
+    "local": {
+      "local": 3,
+      "national": 0
+    },
+    "buy": {
+      "local": 5,
+      "national": 10
+    },
+    "order": {
+      "local": 6,
+      "national": 10
+    },
+    "xlsx": {
+      "local": 5,
+      "national": 10
+    },
+    "new": {
+      "local": 4,
+      "national": 0
+    },
+    "york": {
+      "local": 4,
+      "national": 0
+    },
+    "chicago": {
+      "local": 4,
+      "national": 0
+    },
+    "dallas": {
+      "local": 4,
+      "national": 0
+    },
+    "atlanta": {
+      "local": 4,
+      "national": 0
+    },
+    "phoenix": {
+      "local": 4,
+      "national": 0
+    },
+    "denver": {
+      "local": 4,
+      "national": 0
+    },
+    "abc": {
+      "local": 6,
+      "national": 10
+    },
+    "nbc": {
+      "local": 6,
+      "national": 10
+    },
+    "cbs": {
+      "local": 6,
+      "national": 10
+    },
+    "fox": {
+      "local": 6,
+      "national": 10
+    },
+    "ind": {
+      "local": 6,
+      "national": 10
+    },
+    "wabc": {
+      "local": 4,
+      "national": 0
+    },
+    "wnbc": {
+      "local": 4,
+      "national": 0
+    },
+    "wcbs": {
+      "local": 4,
+      "national": 0
+    },
+    "wfox": {
+      "local": 4,
+      "national": 0
+    },
+    "ktla": {
+      "local": 4,
+      "national": 0
+    },
+    "wpix": {
+      "local": 4,
+      "national": 0
+    },
+    "broadcast": {
+      "local": 6,
+      "national": 10
+    },
+    "national": {
+      "local": 2,
+      "national": 10
+    },
+    "test": {
+      "local": 2,
+      "national": 10
+    },
+    "northstar": {
+      "local": 1,
+      "national": 0
+    },
+    "pdf": {
+      "local": 1,
+      "national": 0
+    }
+  }
+}

@@ -1,0 +1,37 @@
+Estimate ID,Client,Buyer Agency,DMA,TV Station,Network,Show,Flight Date,Time Period,Length,Qty,Unit Rate,Total,Comments,Traffic Owner,Revision Tag,Exception Hint,Unused Hash
+ORD-2026-1001,Acme Auto,North Shore Media,New York, WABC ,ABC,Local News at 6,04/01/2026,EARLY MORNING,15,1,225,225,rotation standard,amanda,rev-1,watch-rate,HASH-alpha-1
+ORD-2026-1002,Beacon Health,Signal Peak Buying,Chicago, WNBC ,NBC,Morning Wake Up,04/02/2026,DAYTIME,30,2,260,520,hold for trafficking,drew,rev-2,none,HASH-beta-2
+ORD-2026-1003,Crown Telecom,Local Lens Agency,Dallas, WCBS ,CBS,Prime Crime,04/03/2026,EARLY FRINGE,60,3,295,885,okay to split week,sam,rev-3,none,HASH-alpha-3
+ORD-2026-1004,Harbor Bank,North Shore Media,Atlanta, WFOX ,FOX,High School Highlights,04/04/2026,PRIME,15,4,330,1320,client prefers sports adjacency,olivia,rev-4,none,HASH-beta-4
+ORD-2026-1005,Acme Auto,Signal Peak Buying,Phoenix, KTLA ,CW,Weekend Sports Wrap,04/05/2026,LATE NEWS,30,1,365,365,priority in first break,amanda,rev-1,none,HASH-alpha-1
+ORD-2026-1006,Beacon Health,Local Lens Agency,Denver, WPIX ,IND,Community Pulse,04/06/2026,WEEKEND,60,2,400,800,requires makegood tracking,drew,rev-2,watch-rate,HASH-beta-2
+ORD-2026-1007,Crown Telecom,North Shore Media,New York, WABC ,ABC,Local News at 6,04/07/2026,EARLY MORNING,15,3,225,675,rotation standard,sam,rev-3,none,HASH-alpha-3
+ORD-2026-1008,Harbor Bank,Signal Peak Buying,Chicago, WNBC ,NBC,Morning Wake Up,04/08/2026,DAYTIME,30,4,260,1040,hold for trafficking,olivia,rev-4,none,HASH-beta-4
+ORD-2026-1009,Acme Auto,Local Lens Agency,Dallas, WCBS ,CBS,Prime Crime,04/09/2026,EARLY FRINGE,60,1,295,295,okay to split week,amanda,rev-1,none,HASH-alpha-1
+ORD-2026-1010,Beacon Health,North Shore Media,Atlanta, WFOX ,FOX,High School Highlights,04/10/2026,PRIME,15,2,330,660,client prefers sports adjacency,drew,rev-2,none,HASH-beta-2
+ORD-2026-1011,Crown Telecom,Signal Peak Buying,Phoenix, KTLA ,CW,Weekend Sports Wrap,04/11/2026,LATE NEWS,30,3,365,1095,priority in first break,sam,rev-3,watch-rate,HASH-alpha-3
+ORD-2026-1012,Harbor Bank,Local Lens Agency,Denver, WPIX ,IND,Community Pulse,04/12/2026,WEEKEND,60,4,400,1600,requires makegood tracking,olivia,rev-4,none,HASH-beta-4
+ORD-2026-1013,Acme Auto,North Shore Media,New York, WABC ,ABC,Local News at 6,04/13/2026,EARLY MORNING,15,1,225,225,rotation standard,amanda,rev-1,none,HASH-alpha-1
+ORD-2026-1014,Beacon Health,Signal Peak Buying,Chicago, WNBC ,NBC,Morning Wake Up,04/14/2026,DAYTIME,30,2,260,520,hold for trafficking,drew,rev-2,none,HASH-beta-2
+ORD-2026-1015,Crown Telecom,Local Lens Agency,Dallas, WCBS ,CBS,Prime Crime,04/15/2026,EARLY FRINGE,60,3,295,885,okay to split week,sam,rev-3,none,HASH-alpha-3
+ORD-2026-1016,Harbor Bank,North Shore Media,Atlanta, WFOX ,FOX,High School Highlights,04/16/2026,PRIME,15,4,330,1320,client prefers sports adjacency,olivia,rev-4,watch-rate,HASH-beta-4
+ORD-2026-1017,Acme Auto,Signal Peak Buying,Phoenix, KTLA ,CW,Weekend Sports Wrap,04/17/2026,LATE NEWS,30,1,365,365,priority in first break,amanda,rev-1,none,HASH-alpha-1
+ORD-2026-1018,Beacon Health,Local Lens Agency,Denver, WPIX ,IND,Community Pulse,04/18/2026,WEEKEND,60,2,400,800,requires makegood tracking,drew,rev-2,none,HASH-beta-2
+ORD-2026-1019,Crown Telecom,North Shore Media,New York, WABC ,ABC,Local News at 6,04/19/2026,EARLY MORNING,15,3,225,675,rotation standard,sam,rev-3,none,HASH-alpha-3
+ORD-2026-1020,Harbor Bank,Signal Peak Buying,Chicago, WNBC ,NBC,Morning Wake Up,04/20/2026,DAYTIME,30,4,260,1040,hold for trafficking,olivia,rev-4,none,HASH-beta-4
+ORD-2026-1021,Acme Auto,Local Lens Agency,Dallas, WCBS ,CBS,Prime Crime,04/21/2026,EARLY FRINGE,60,1,295,295,okay to split week,amanda,rev-1,watch-rate,HASH-alpha-1
+ORD-2026-1022,Beacon Health,North Shore Media,Atlanta, WFOX ,FOX,High School Highlights,04/22/2026,PRIME,15,2,330,660,client prefers sports adjacency,drew,rev-2,none,HASH-beta-2
+ORD-2026-1023,Crown Telecom,Signal Peak Buying,Phoenix, KTLA ,CW,Weekend Sports Wrap,04/23/2026,LATE NEWS,30,3,365,1095,priority in first break,sam,rev-3,none,HASH-alpha-3
+ORD-2026-1024,Harbor Bank,Local Lens Agency,Denver, WPIX ,IND,Community Pulse,04/24/2026,WEEKEND,60,4,400,1600,requires makegood tracking,olivia,rev-4,none,HASH-beta-4
+ORD-2026-1025,Acme Auto,North Shore Media,New York, WABC ,ABC,Local News at 6,04/25/2026,EARLY MORNING,15,1,225,225,rotation standard,amanda,rev-1,none,HASH-alpha-1
+ORD-2026-1026,Beacon Health,Signal Peak Buying,Chicago, WNBC ,NBC,Morning Wake Up,04/26/2026,DAYTIME,30,2,260,520,hold for trafficking,drew,rev-2,watch-rate,HASH-beta-2
+ORD-2026-1027,Crown Telecom,Local Lens Agency,Dallas, WCBS ,CBS,Prime Crime,04/27/2026,EARLY FRINGE,60,3,295,885,okay to split week,sam,rev-3,none,HASH-alpha-3
+ORD-2026-1028,Harbor Bank,North Shore Media,Atlanta, WFOX ,FOX,High School Highlights,04/28/2026,PRIME,15,4,330,1320,client prefers sports adjacency,olivia,rev-4,none,HASH-beta-4
+ORD-2026-1029,Acme Auto,Signal Peak Buying,Phoenix, KTLA ,CW,Weekend Sports Wrap,04/29/2026,LATE NEWS,30,1,365,365,priority in first break,amanda,rev-1,none,HASH-alpha-1
+ORD-2026-1030,Beacon Health,Local Lens Agency,Denver, WPIX ,IND,Community Pulse,04/30/2026,WEEKEND,60,2,400,800,requires makegood tracking,drew,rev-2,none,HASH-beta-2
+ORD-2026-1031,Crown Telecom,North Shore Media,New York, WABC ,ABC,Local News at 6,05/01/2026,EARLY MORNING,15,3,225,675,rotation standard,sam,rev-3,watch-rate,HASH-alpha-3
+ORD-2026-1032,Harbor Bank,Signal Peak Buying,Chicago, WNBC ,NBC,Morning Wake Up,05/02/2026,DAYTIME,30,4,260,1040,hold for trafficking,olivia,rev-4,none,HASH-beta-4
+ORD-2026-1033,Acme Auto,Local Lens Agency,Dallas, WCBS ,CBS,Prime Crime,05/03/2026,EARLY FRINGE,60,1,295,295,okay to split week,amanda,rev-1,none,HASH-alpha-1
+ORD-2026-1034,Beacon Health,North Shore Media,Atlanta, WFOX ,FOX,High School Highlights,05/04/2026,PRIME,15,2,330,660,client prefers sports adjacency,drew,rev-2,none,HASH-beta-2
+ORD-2026-1035,Crown Telecom,Signal Peak Buying,Phoenix, KTLA ,CW,Weekend Sports Wrap,05/05/2026,LATE NEWS,30,3,365,1095,priority in first break,sam,rev-3,none,HASH-alpha-3
+ORD-2026-1036,Harbor Bank,Local Lens Agency,Denver, WPIX ,IND,Community Pulse,05/06/2026,WEEKEND,60,4,400,1600,requires makegood tracking,olivia,rev-4,watch-rate,HASH-beta-4
